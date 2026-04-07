@@ -28,7 +28,8 @@ Agar script bisa mengirim file ke Server B tanpa meminta password, jalankan peri
    chmod +x /home/scripts/backup_db.sh
    ```
 3. Buka file tersebut (`nano /home/scripts/backup_db.sh`) dan sesuaikan **hanya** variabel berikut:
-   - `DB_PASS`: Password root MariaDB Anda.
+   - `DB_USER`: Username Server MariaDB.
+   - `DB_PASS`: Password Server MariaDB.
    - `REMOTE_USER`: Username SSH di Server B.
    - `REMOTE_HOST`: IP Address Server B.
    - `REMOTE_DIR`: Folder tujuan di Server B (pastikan foldernya sudah dibuat).
